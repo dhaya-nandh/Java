@@ -1,0 +1,8 @@
+class Revstr{
+  public static void main(String args[])
+  {
+    string s1=new string("enter the name:")
+    scanner sc=sc.s1
+    rev=s1.split(" ").join(" ")
+    }
+  }
