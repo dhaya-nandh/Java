@@ -6,7 +6,7 @@ class MyThread extends Thread {
     }
 }
 
-public class Main {
+public class Thread_class {
     public static void main(String[] args) {
         MyThread t1 = new MyThread();
         t1.start(); // run() automatic-aa call aagum

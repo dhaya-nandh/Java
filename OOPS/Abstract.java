@@ -12,7 +12,7 @@ class Dog extends Animal {
     }
 }
 
-public class Main {
+public class Abstract {
     public static void main(String[] args) {
         Dog d = new Dog();
         d.sound();

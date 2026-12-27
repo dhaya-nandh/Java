@@ -6,7 +6,7 @@ class MyThread implements Runnable {
     }
 }
 
-public class Main {
+public class Runnable_interface {
     public static void main(String[] args) {
         MyThread obj = new MyThread();
         Thread t1 = new Thread(obj);
